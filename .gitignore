@@ -1,0 +1,22 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn.lock
+pnpm-lock.yaml
+
+# Env
+.env
+
+# Next.js
+.next/
+out/
+
+# Build
+dist/
+build/
+
+# Playwright
+playwright/.cache/
+
+# OS
+.DS_Store

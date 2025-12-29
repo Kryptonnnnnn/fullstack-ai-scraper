@@ -1,0 +1,19 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont;
+  background: #0f172a; /* slate-900 */
+  color: #e5e7eb; /* gray-200 */
+}
+
+a {
+  color: #60a5fa;
+  text-decoration: none;
+}
+
+input, button {
+  font-family: inherit;
+}

@@ -1,0 +1,25 @@
+{
+  "name": "backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "worker": "tsx src/queue/worker.ts",
+    "db:push": "drizzle-kit push:pg"
+  },
+  "dependencies": {
+    "bullmq": "^5.10.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "drizzle-orm": "^0.30.10",
+    "express": "^4.19.2",
+    "pg": "^8.11.5",
+    "playwright": "^1.46.0",
+    "ioredis": "^5.4.1"
+  },
+  "devDependencies": {
+  "drizzle-kit": "^0.20.18",
+  "tsx": "^4.16.0",
+  "typescript": "^5.4.5"
+}
+}
