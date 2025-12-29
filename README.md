@@ -46,7 +46,7 @@ The system scrapes the website, processes the request asynchronously using a bac
 
 ### 1. Clone Repository
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/Kryptonnnnnn/fullstack-ai-scraper>
 cd fullstack-ai-scraper
 
 2. Start Services (Postgres + Redis)
